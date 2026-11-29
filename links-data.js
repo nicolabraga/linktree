@@ -1,9 +1,10 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 29/11/2026 08:40
+// Atualizado em: 29/11/2026 10:20
 window.LINKS_DATA = {
-  "updated_at": "29/11/2026 08:40",
+  "updated_at": "29/11/2026 10:20",
   "links": [
+    {"href": "https://fotopix.com.br/album/2c1424", "text": "CRECI RUN - Corrida - Fortaleza - 29/11/2026"},
     {"href": "https://fotopix.com.br/album/2c140d", "text": "Giro d italia - ciclismo - Fortaleza - 29/11/2026"},
     {"href": "https://fotopix.com.br/album/2a63d4", "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 29/11/2026"},
     {"href": "https://fotopix.com.br/album/2a63fc", "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 28/11/2026"},
