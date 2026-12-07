@@ -1,9 +1,10 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 07/12/2026 07:20
+// Atualizado em: 07/12/2026 07:40
 window.LINKS_DATA = {
-  "updated_at": "07/12/2026 07:20",
+  "updated_at": "07/12/2026 07:40",
   "links": [
+    {"href": "https://fotopix.com.br/album/2c2a39", "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 07/12/2026"},
     {"href": "https://fotopix.com.br/album/2c2767", "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 07/12/2026"},
     {"href": "https://fotopix.com.br/album/2c5c4b", "text": "32ª Corrida UNIFOR - Corrida - Fortaleza - 06/12/2026"},
     {"href": "https://fotopix.com.br/album/2c275c", "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 06/12/2026"},
