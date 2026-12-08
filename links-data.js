@@ -1,9 +1,10 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 08/12/2026 08:00
+// Atualizado em: 08/12/2026 19:20
 window.LINKS_DATA = {
-  "updated_at": "08/12/2026 08:00",
+  "updated_at": "08/12/2026 19:20",
   "links": [
+    {"href": "https://fotopix.com.br/album/2c28c9", "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 08/12/2026"},
     {"href": "https://fotopix.com.br/album/2c9971", "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 08/12/2026"},
     {"href": "https://fotopix.com.br/album/2c2a44", "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 08/12/2026"},
     {"href": "https://fotopix.com.br/album/2c29b6", "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 08/12/2026"},
