@@ -1,9 +1,11 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 07/12/2026 19:20
+// Atualizado em: 08/12/2026 07:20
 window.LINKS_DATA = {
-  "updated_at": "07/12/2026 19:20",
+  "updated_at": "08/12/2026 07:20",
   "links": [
+    {"href": "https://fotopix.com.br/album/2c2772", "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 08/12/2026"},
+    {"href": "https://fotopix.com.br/album/2c9959", "text": "Treino Jardins de Monet Corrida Manhã - Eusébio - 08/12/2026"},
     {"href": "https://fotopix.com.br/album/2c28c3", "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 07/12/2026"},
     {"href": "https://fotopix.com.br/album/2c2a39", "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 07/12/2026"},
     {"href": "https://fotopix.com.br/album/2c2767", "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 07/12/2026"},
