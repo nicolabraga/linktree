@@ -1,9 +1,10 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 13/12/2026 07:40
+// Atualizado em: 13/12/2026 19:20
 window.LINKS_DATA = {
-  "updated_at": "13/12/2026 07:40",
+  "updated_at": "13/12/2026 19:20",
   "links": [
+    {"href": "https://fotopix.com.br/album/2c28fb", "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 13/12/2026"},
     {"href": "https://fotopix.com.br/album/2cc05f", "text": "Jungle Run - Corrida - Fortaleza - 13/12/2026"},
     {"href": "https://fotopix.com.br/album/2c27aa", "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 13/12/2026"},
     {"href": "https://fotopix.com.br/album/2c28f4", "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 12/12/2026"},
